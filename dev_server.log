@@ -1,0 +1,42 @@
+
+> bakkers-van-oost@0.0.0 start
+> ng serve
+
+❯ Building...
+✔ Building...
+Initial chunk files | Names         |  Raw size
+polyfills.js        | polyfills     |  90.20 kB |
+main.js             | main          |  18.51 kB |
+styles.css          | styles        |  14.35 kB |
+
+                    | Initial total | 123.06 kB
+
+Application bundle generation complete. [2.358 seconds]
+
+Watch mode enabled. Watching for file changes...
+NOTE: Raw file sizes do not reflect development server per-request transformations.
+  ➜  Local:   http://localhost:4200/
+❯ Changes detected. Rebuilding...
+✔ Changes detected. Rebuilding...
+Initial chunk files | Names | Raw size
+main.js             | main  | 19.30 kB |
+
+Application bundle generation complete. [0.351 seconds]
+
+Page reload sent to client(s).
+❯ Changes detected. Rebuilding...
+✔ Changes detected. Rebuilding...
+Initial chunk files | Names | Raw size
+main.js             | main  | 19.50 kB |
+
+Application bundle generation complete. [0.193 seconds]
+
+Page reload sent to client(s).
+❯ Changes detected. Rebuilding...
+✔ Changes detected. Rebuilding...
+Initial chunk files | Names | Raw size
+main.js             | main  | 19.51 kB |
+
+Application bundle generation complete. [0.214 seconds]
+
+Page reload sent to client(s).
